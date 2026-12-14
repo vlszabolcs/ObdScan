@@ -1,0 +1,87 @@
+# Generic SAE J2012 OBD-II codes (subset). Format: CODE,Description
+# Drop in a bigger list with the same format to extend it.
+P0010,"A" Camshaft Position Actuator Circuit (Bank 1)
+P0011,"A" Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)
+P0012,"A" Camshaft Position - Timing Over-Retarded (Bank 1)
+P0016,Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)
+P0100,Mass or Volume Air Flow Circuit Malfunction
+P0101,Mass or Volume Air Flow Circuit Range/Performance
+P0102,Mass or Volume Air Flow Circuit Low Input
+P0103,Mass or Volume Air Flow Circuit High Input
+P0105,Manifold Absolute Pressure/Barometric Pressure Circuit
+P0106,Manifold Absolute Pressure/Barometric Pressure Circuit Range/Performance
+P0107,Manifold Absolute Pressure/Barometric Pressure Circuit Low Input
+P0108,Manifold Absolute Pressure/Barometric Pressure Circuit High Input
+P0110,Intake Air Temperature Circuit
+P0112,Intake Air Temperature Circuit Low Input
+P0113,Intake Air Temperature Circuit High Input
+P0115,Engine Coolant Temperature Circuit
+P0116,Engine Coolant Temperature Circuit Range/Performance
+P0117,Engine Coolant Temperature Circuit Low Input
+P0118,Engine Coolant Temperature Circuit High Input
+P0120,Throttle/Pedal Position Sensor/Switch A Circuit
+P0121,Throttle/Pedal Position Sensor/Switch A Circuit Range/Performance
+P0122,Throttle/Pedal Position Sensor/Switch A Circuit Low Input
+P0123,Throttle/Pedal Position Sensor/Switch A Circuit High Input
+P0125,Insufficient Coolant Temperature for Closed Loop Fuel Control
+P0128,Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)
+P0130,O2 Sensor Circuit (Bank 1 Sensor 1)
+P0131,O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)
+P0132,O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)
+P0133,O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)
+P0134,O2 Sensor Circuit No Activity Detected (Bank 1 Sensor 1)
+P0135,O2 Sensor Heater Circuit (Bank 1 Sensor 1)
+P0136,O2 Sensor Circuit (Bank 1 Sensor 2)
+P0137,O2 Sensor Circuit Low Voltage (Bank 1 Sensor 2)
+P0138,O2 Sensor Circuit High Voltage (Bank 1 Sensor 2)
+P0139,O2 Sensor Circuit Slow Response (Bank 1 Sensor 2)
+P0141,O2 Sensor Heater Circuit (Bank 1 Sensor 2)
+P0171,System Too Lean (Bank 1)
+P0172,System Too Rich (Bank 1)
+P0174,System Too Lean (Bank 2)
+P0175,System Too Rich (Bank 2)
+P0200,Injector Circuit
+P0201,Injector Circuit - Cylinder 1
+P0202,Injector Circuit - Cylinder 2
+P0203,Injector Circuit - Cylinder 3
+P0204,Injector Circuit - Cylinder 4
+P0217,Engine Coolant Over Temperature Condition
+P0230,Fuel Pump Primary Circuit
+P0300,Random/Multiple Cylinder Misfire Detected
+P0301,Cylinder 1 Misfire Detected
+P0302,Cylinder 2 Misfire Detected
+P0303,Cylinder 3 Misfire Detected
+P0304,Cylinder 4 Misfire Detected
+P0325,Knock Sensor 1 Circuit (Bank 1 or Single Sensor)
+P0335,Crankshaft Position Sensor A Circuit
+P0340,Camshaft Position Sensor Circuit (Bank 1)
+P0351,Ignition Coil A Primary/Secondary Circuit
+P0352,Ignition Coil B Primary/Secondary Circuit
+P0353,Ignition Coil C Primary/Secondary Circuit
+P0354,Ignition Coil D Primary/Secondary Circuit
+P0400,Exhaust Gas Recirculation Flow
+P0401,Exhaust Gas Recirculation Flow Insufficient Detected
+P0402,Exhaust Gas Recirculation Flow Excessive Detected
+P0420,Catalyst System Efficiency Below Threshold (Bank 1)
+P0430,Catalyst System Efficiency Below Threshold (Bank 2)
+P0440,Evaporative Emission Control System
+P0441,Evaporative Emission Control System Incorrect Purge Flow
+P0442,Evaporative Emission Control System Leak Detected (Small Leak)
+P0446,Evaporative Emission Control System Vent Control Circuit
+P0455,Evaporative Emission Control System Leak Detected (Large Leak)
+P0456,Evaporative Emission Control System Leak Detected (Very Small Leak)
+P0500,Vehicle Speed Sensor
+P0505,Idle Air Control System
+P0506,Idle Air Control System RPM Lower Than Expected
+P0507,Idle Air Control System RPM Higher Than Expected
+P0560,System Voltage
+P0562,System Voltage Low
+P0563,System Voltage High
+P0601,Internal Control Module Memory Check Sum Error
+P0700,Transmission Control System (MIL Request)
+P0715,Input/Turbine Speed Sensor Circuit
+P2195,O2 Sensor Signal Biased/Stuck Lean (Bank 1 Sensor 1)
+P2196,O2 Sensor Signal Biased/Stuck Rich (Bank 1 Sensor 1)
+U0100,Lost Communication With ECM/PCM "A"
+U0101,Lost Communication With TCM
+U0121,Lost Communication With Anti-Lock Brake System (ABS) Control Module
